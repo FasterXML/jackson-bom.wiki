@@ -36,7 +36,7 @@ or including similar set up for GMM maven plugin:
 </build>
 ```
 
-For verifying goodness of GMM:
+For verifying goodness of GMM: (courtesy of @jjohannes):
 
 ```
 If you ever want to test something manually yourself. You can do:
