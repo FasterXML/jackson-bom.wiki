@@ -36,4 +36,33 @@ or including similar set up for GMM maven plugin:
 </build>
 ```
 
-For verifying goodness o
+For verifying goodness of GMM:
+
+```
+If you ever want to test something manually yourself. You can do:
+
+1. Create a folder with two empty files `settings.gradle.kts` and `build.gradle.kts`
+2. Put his into `build.gradle.kts`
+
+```
+plugins {
+    id("java-library")
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // change dependencies and versions here to see effects
+    implementation(platform("com.fasterxml.jackson:jackson-bom:2.12.6.20220326"))
+    implementation("com.fasterxml.jackson.core:jackson-databind")
+    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf")
+}
+```
+
+3. Run `gradle :dependencies --configuration compileClasspath --scan`
+
+You can look at the  dependencies tree printed to console or open the _Build Scan Link_ and explore the results in the browser.
+```
+
