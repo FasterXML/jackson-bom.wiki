@@ -58,7 +58,6 @@ dependencies {
     implementation("com.fasterxml.jackson.core:jackson-databind")
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf")
 }
-```
 
 3. Run `gradle :dependencies --configuration compileClasspath --scan`
 
