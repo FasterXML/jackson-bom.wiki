@@ -44,7 +44,6 @@ If you ever want to test something manually yourself. You can do:
 1. Create a folder with two empty files `settings.gradle.kts` and `build.gradle.kts`
 2. Put this into `build.gradle.kts`
 
-```
 plugins {
     id("java-library")
 }
